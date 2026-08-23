@@ -1,0 +1,156 @@
+{
+  "parque-cafe": {
+    "src": "assets/img/parque-cafe.jpg",
+    "title": "A panoramic view of a vibrant blue sky with wispy clouds stretches above rolling green hills and a lush landscape. In the foreground, a variety of trees and tropical plants can be seen, adding depth to the scene. In the background, distant mountains partially covered in clouds create a tranquil setting, illuminated by bright sunlight.",
+    "creator": "Rachel Cortés Torres",
+    "creator_url": "https://rachelcortes.blog/",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://wordpress.org/photos/photo/34269dc9ee/",
+    "source": "wordpress"
+  },
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "title": "File:Mother nature valparai.jpg",
+    "creator": "Divyacskn1289",
+    "creator_url": "https://commons.wikimedia.org/w/index.php?title=User:Divyacskn1289&action=edit&redlink=1",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=49323073",
+    "source": "wikimedia"
+  },
+  "cocora": {
+    "src": "assets/img/cocora.jpg",
+    "title": "Cocora Valley",
+    "creator": "Ricardo Gonzalez Arango",
+    "creator_url": "https://commons.wikimedia.org/w/index.php?title=User:Elmismootravez&action=edit&redlink=1",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=79305276",
+    "source": "wikimedia"
+  },
+  "panaca": {
+    "src": "assets/img/panaca.jpg",
+    "title": "Country Field",
+    "creator": "Ian Livesey",
+    "creator_url": "https://www.flickr.com/photos/ianlivesey",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://stocksnap.io/photo/country-field-XTRAJDQIPV",
+    "source": "stocksnap"
+  },
+  "manifesto": {
+    "src": "assets/img/manifesto.jpg",
+    "title": "Shade coffee plantation landscape Chikmagalur",
+    "creator": "Anand Osuri",
+    "creator_url": "https://commons.wikimedia.org/wiki/User:Anand.osuri",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=60471868",
+    "source": "wikimedia"
+  },
+  "salento": {
+    "src": "assets/img/salento.jpg",
+    "title": "Vertiginous Streets in Ouro Preto - Minas Gerais - Brazil",
+    "creator": "Adam Jones Adam63",
+    "creator_url": "https://commons.wikimedia.org/wiki/User:Adam63",
+    "license": "by-sa",
+    "license_version": "3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=7398390",
+    "source": "wikimedia"
+  },
+  "room-suite": {
+    "src": "assets/img/room-suite.jpg",
+    "title": "Hotel Flor Guest Room Double Queen",
+    "creator": "Evolve&Co",
+    "creator_url": "https://commons.wikimedia.org/w/index.php?title=User:Evolve%26Co&action=edit&redlink=1",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=146824879",
+    "source": "wikimedia"
+  },
+  "room-triple": {
+    "src": "assets/img/room-triple.jpg",
+    "title": "Hotel Porto Santa Maria, Funchal, Madeira",
+    "creator": "Paul Stephenson",
+    "creator_url": "https://www.flickr.com/photos/25979189@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=9839020",
+    "source": "wikimedia"
+  },
+  "room-cuadruple": {
+    "src": "assets/img/room-cuadruple.jpg",
+    "title": "A cozy hotel room featuring a queen-sized bed with a light-colored headboard and two teal cushions.",
+    "creator": "Mayur",
+    "creator_url": "https://pixelgrowinfotech.com/",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://wordpress.org/photos/photo/36168414d8/",
+    "source": "wordpress"
+  },
+  "room-quintuple": {
+    "src": "assets/img/room-quintuple.jpg",
+    "title": "Hotel guest room, interior design",
+    "creator": "",
+    "creator_url": "",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.rawpixel.com/image/6041587/photo-image-public-domain-free-bedroom",
+    "source": "rawpixel"
+  },
+  "pool": {
+    "src": "assets/img/pool.jpg",
+    "title": "Pool Resort",
+    "creator": "World Travel Adventures",
+    "creator_url": "https://stocksnap.io",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://stocksnap.io/photo/pool-resort-O3ETYCN1WY",
+    "source": "stocksnap"
+  },
+  "breakfast": {
+    "src": "assets/img/breakfast.jpg",
+    "title": "A long buffet table is laden with an assortment of breakfast pastries, including croissants, muffins, sliced cakes, and a bowl of rice pudding.",
+    "creator": "Faisal Ahammad",
+    "creator_url": "https://faisalahammad.com",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://wordpress.org/photos/photo/72768c90e4/",
+    "source": "wordpress"
+  },
+  "gallery-1": {
+    "src": "assets/img/gallery-1.jpg",
+    "title": "Canopy green trees",
+    "creator": "",
+    "creator_url": "",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.rawpixel.com/image/3282847/free-photo-image-road-forest-eco-rainforest",
+    "source": "rawpixel"
+  },
+  "gallery-2": {
+    "src": "assets/img/gallery-2.jpg",
+    "title": "Peaberry coffee beans, close up",
+    "creator": "Ragesoss",
+    "creator_url": "https://commons.wikimedia.org/wiki/User:Ragesoss",
+    "license": "by-sa",
+    "license_version": "3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=5704390",
+    "source": "wikimedia"
+  }
+}
