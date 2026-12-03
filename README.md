@@ -11,6 +11,7 @@ estático (HTML + CSS + JS, sin build, sin npm) y listo para subir a cualquier h
 |---|---|---|---|
 | [`hotel-tres-altares`](hotel-tres-altares/) | Hotel Tres Altares — Sabaneta, Antioquia | Fotos del hotel pendientes | [Ver](https://bayronlondonoc.github.io/websites-examples/hotel-tres-altares/) |
 | [`hotel-eden-parque-del-cafe`](hotel-eden-parque-del-cafe/) | Hotel El Edén Parque del Café — Montenegro, Quindío | Completo | [Ver](https://bayronlondonoc.github.io/websites-examples/hotel-eden-parque-del-cafe/) |
+| [`pos-restaurantes`](pos-restaurantes/) | Mise, POS para restaurantes a la mesa (producto propio, nombre provisional) | Prototipo con datos de ejemplo | [Ver](https://bayronlondonoc.github.io/websites-examples/pos-restaurantes/) |
 
 ## Cómo agregar un proyecto
 
