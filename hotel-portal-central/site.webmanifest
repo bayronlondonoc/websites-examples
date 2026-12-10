@@ -1,0 +1,29 @@
+{
+  "name": "Hotel Portal Central",
+  "short_name": "Portal Central",
+  "description": "Hotel en Itagüí, sur del Valle de Aburrá.",
+  "lang": "es-CO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#F6F0E8",
+  "theme_color": "#97172E",
+  "icons": [
+    {
+      "src": "assets/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/brand/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

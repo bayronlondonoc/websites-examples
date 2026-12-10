@@ -1,0 +1,40 @@
+# Hotel Portal Central
+
+> Hotel en Itagüí, Antioquia, Colombia, en el sur del Valle de Aburrá (área metropolitana de Medellín). Calle 85 #52-25, cerca de la Central Mayorista de Antioquia y a pocas cuadras de la estación Ayurá del Metro. Siete categorías de habitación, restaurante, servicio a la habitación, coworking, sala de juntas, gimnasio, lavandería, recepción 24 horas y parqueadero cubierto sin costo.
+
+## Datos clave
+
+- Dirección: Calle 85 #52-25, Itagüí, Antioquia, Colombia (código postal 055411)
+- WhatsApp de reservas y recepción: +57 350 799 7063
+- WhatsApp comercial (empresas, grupos y convenios): +57 324 395 4793
+- Correo: comercial@hotelportalcentral.co
+- Check-in desde las 3:00 p. m.; check-out hasta las 2:00 p. m.
+- Recepción abierta las 24 horas
+- Parqueadero cubierto y sin costo para carros y motos, sujeto a disponibilidad
+- No se admiten mascotas. No se fuma en habitaciones ni espacios cerrados
+- Reserva confirmada con anticipo del 35 %; el 65 % restante se paga en el check-in
+- Tarifas de referencia por noche, sin desayuno, vigentes del 1 de diciembre de 2026 al 31 de enero de 2027 y sujetas a disponibilidad.
+
+## Habitaciones
+
+- [Habitación Standard](https://hotelportalcentral.co/habitacion-estandar/): 1 a 2 personas; 1 cama doble de 1,40 m; ventilador. Desde $137.000 COP por noche (1 persona).
+- [Habitación Estándar Superior](https://hotelportalcentral.co/habitacion-deluxe/): 2 personas; 1 cama doble de 1,40 m; aire acondicionado. Desde $162.000 COP por noche (1 persona).
+- [Suite Estándar](https://hotelportalcentral.co/habitacion-suite/): 1 a 2 personas; 1 cama doble; aire acondicionado. Desde $182.000 COP por noche (1 persona).
+- [Suite Superior](https://hotelportalcentral.co/habitacion-suite-superior/): 1 a 2 personas; 1 cama doble; aire acondicionado. Desde $207.000 COP por noche (1 persona).
+- [Habitación Doble](https://hotelportalcentral.co/habitacion-doble/): 2 personas (hasta 3); 2 camas sencillas de 1,20 m; ventilador. Desde $204.000 COP por noche (2 personas).
+- [Habitación Triple](https://hotelportalcentral.co/habitacion-triple/): 3 personas (hasta 4); 3 camas sencillas de 1,20 m; ventilador. Desde $225.000 COP por noche (3 personas).
+- [Habitación Cuádruple](https://hotelportalcentral.co/habitacion-cuadruple/): Hasta 4 personas; 4 camas sencillas; dos ventiladores. Desde $261.000 COP por noche (4 personas).
+
+## Páginas
+
+- [Habitaciones y comparación](https://hotelportalcentral.co/habitaciones/): las siete categorías con capacidad, camas, clima y tarifa.
+- [Instalaciones y servicios](https://hotelportalcentral.co/instalaciones-y-servicios/): restaurante y horarios, servicio a la habitación, coworking, sala de juntas, gimnasio, lavandería, parqueadero y recepción.
+- [Preguntas frecuentes](https://hotelportalcentral.co/preguntas-frecuentes/): horarios, pagos, cancelaciones, desayuno, mascotas, descuentos y documentos.
+- [Políticas del hotel](https://hotelportalcentral.co/politicas/): reservas, pagos, cancelaciones, alojamiento, menores de edad, alimentación, descuentos y lavandería.
+- [Contacto y ubicación](https://hotelportalcentral.co/contacto/): dirección, mapa, lugares cercanos y cotizaciones para empresas.
+- [Galería](https://hotelportalcentral.co/galeria/): fotos del hotel.
+
+## Optional
+
+- [Toda la información en texto](https://hotelportalcentral.co/llms-full.txt)
+- [Política de tratamiento de datos personales](https://hotelportalcentral.co/politica-tratamiento-datos/)
